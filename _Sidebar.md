@@ -5,6 +5,7 @@
 
 ## ERD
 - [ERD](https://github.com/masters2023-project-03-second-hand/second-hand-max-be-b/wiki/ERD)
+- [스키마](https://github.com/masters2023-project-03-second-hand/second-hand-max-be-b/wiki/%EC%8A%A4%ED%82%A4%EB%A7%88)
 
 ## 기술 적용기
 - [Git submodule 적용기](https://github.com/masters2023-project-03-second-hand/second-hand-max-be-b/wiki/Git-submodules-%EC%A0%81%EC%9A%A9%EA%B8%B0)
