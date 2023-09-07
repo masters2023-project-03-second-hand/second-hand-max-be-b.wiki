@@ -4,7 +4,7 @@
 - [BE 룰](https://github.com/masters2023-project-03-second-hand/second-hand-max-be-b/wiki/BE-%EB%A3%B0)
 
 ## ERD
-- [ERD] (https://github.com/masters2023-project-03-second-hand/second-hand-max-be-b/wiki/ERD)
+- [ERD](https://github.com/masters2023-project-03-second-hand/second-hand-max-be-b/wiki/ERD)
 
 ## 기술 적용기
 - [Git submodule 적용기](https://github.com/masters2023-project-03-second-hand/second-hand-max-be-b/wiki/Git-submodules-%EC%A0%81%EC%9A%A9%EA%B8%B0)
