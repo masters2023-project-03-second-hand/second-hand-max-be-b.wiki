@@ -141,4 +141,43 @@ jobs:
 
 이를 ghcr에 올려야 하기 때문에 ghcr에 로그인합니다.
 ```yaml
+      # GHCR(github container registry) 로그인
+      - name: Login to GHCR
+        uses: docker/login-action@v1
+        with:
+          registry: ghcr.io
+          username: ${{secrets.GH_USER}}
+          password: ${{secrets.PRIVATE_REPO_ACCESS_TOKEN}}
 ```
+
+그리고 빌드 & 푸시!
+```yaml
+      # Build & Push to GHCR
+      - name: Build and push
+        uses: docker/build-push-action@v2
+        id: docker_build
+        with:
+          context: .
+          file: ./Dockerfile
+          push: true
+          tags: |
+            ghcr.io/${{secrets.GH_USER}}/secondhand:0.0
+```
+
+이제 해당 이미지를 EC2 환경에서 pull 받아야 합니다.
+```yaml
+          script: |
+            echo ${{secrets.PRIVATE_REPO_ACCESS_TOKEN}} >> TOKEN.txt
+            cat TOKEN.txt | docker login https://ghcr.io -u ${{secrets.GH_USER}} --password-stdin
+            
+            docker-compose -f docker-compose-deploy.yml down -v
+            docker-compose -f docker-compose-deploy.yml pull
+            docker-compose -f docker-compose-deploy.yml up -d
+            docker image prune -f
+```
+
+이때 ghcr에 접근할 수 있어야 하기 때문에 맨 처음 단계에서 발급받았던 access token을 이용해 로그인합니다.
+이후 이미지를 pull받아 컨테이너를 실행시켜주면 성공하게 됩니다.
+
+## 결론
+docker hub는 private을 하나 밖에 못만들지만 github container registry를 사용해 여러 개의 private 이미지도 관리할 수 있어 개인이 사용하기에 좋다고 생각합니다.
