@@ -1,9 +1,15 @@
 ## 기술 스택
 - Java11
-- Spring Boot
-- Spring Data Jpa
+- Spring
+  - Spring Boot 2.7.4
+  - Spring Data Jpa
+  - Spring validation
 - MySQL
 - Lombok
+- OAuth2
+- Test
+  - RestAssured
+  - Testcontainer
 
 ## 코드 컨벤션
 - 우아한 형제들 컨벤션
