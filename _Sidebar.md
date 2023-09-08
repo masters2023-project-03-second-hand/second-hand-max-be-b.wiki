@@ -1,4 +1,5 @@
 ## Home
+- [그라운드 룰](https://github.com/masters2023-project-03-second-hand/second-hand-max-be-b/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 
 ## BE 룰
 - [BE 룰](https://github.com/masters2023-project-03-second-hand/second-hand-max-be-b/wiki/BE-%EB%A3%B0)
