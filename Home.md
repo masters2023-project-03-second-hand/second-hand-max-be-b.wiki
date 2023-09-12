@@ -26,3 +26,6 @@
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=MySQL&logoColor=white)
 ![oauth2](https://img.shields.io/badge/oauth2-EB5424?style=flat&logo=auth0&logoColor=white)
 
+## CI/CD
+![image](https://github.com/masters2023-project-03-second-hand/second-hand-max-be-b/assets/66981851/7fe21b96-6b7b-4f26-abfd-f5484de68c53)
+
