@@ -85,6 +85,7 @@ jacoco {
 ```
 
 여기까지 수행했다면 아래와 같이 `test.exec` 파일이 생성된 것을 확인할 수 있습니다. 이 파일은 jacoco가 테스트코드를 실행하고 코드 커버리지를 분석해 만들어준 보고서 파일입니다.
+
 ![image](https://github.com/masters2023-project-03-second-hand/second-hand-max-be-b/assets/66981851/5d2181fa-9e63-44c5-91f7-7f50b4b548c8)
 
 하지만 이 파일은 바이너리 파일이기 때문에 우리가 읽을 수 없습니다.
