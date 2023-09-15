@@ -139,3 +139,4 @@ Jacoco Gradle 플러그인은 `jacocoTestReport`라는 태스크가 존재합니
 
 ![image](https://github.com/masters2023-project-03-second-hand/second-hand-max-be-b/assets/66981851/d473bc2f-cc6f-4551-8ebd-94d56acbc8a9)
 
+## Github actions를 통한 커비리지 리포트 생성
