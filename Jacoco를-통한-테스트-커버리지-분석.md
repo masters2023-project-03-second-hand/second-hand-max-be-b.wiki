@@ -140,3 +140,26 @@ Jacoco Gradle 플러그인은 `jacocoTestReport`라는 태스크가 존재합니
 ![image](https://github.com/masters2023-project-03-second-hand/second-hand-max-be-b/assets/66981851/d473bc2f-cc6f-4551-8ebd-94d56acbc8a9)
 
 ## Github actions를 통한 커비리지 리포트 생성
+이제 jacoco를 통한 코드 커버리지를 알 수 있습니다. 그런데 PR마다 커버리지가 어느정도 되는지 알고 싶어 아래와 같이 github actions를 통해 커버리지 측정 결과를 PR에 코멘트 형식으로 달도록 설정했습니다.
+```yaml
+      # 테스트 커버리지를 PR에 코멘트로 등록합니다
+      - name: Comment test coverage on PR
+        id: jacoco
+        uses: madrapps/jacoco-report@v1.2
+        with:
+          title: 📝 테스트 커버리지 리포트
+          paths: ${{ github.workspace }}/build/jacoco/index.xml
+          token: ${{ secrets.PRIVATE_REPO_ACCESS_TOKEN }}
+          min-coverage-overall: 50
+          min-coverage-changed-files: 50
+```
+- min-coverage-overall
+  - 프로젝트 전체 테스트커버리지에 대한 기준입니다.
+- min-coverage-chaged-files
+  - 변경이 일어난 파일의 테스트 커버리지에 대한 기준입니다.
+
+## 결론
+이번에 코드 커버리지를 측정하는 작업을 수행했습니다.
+제가 생각하는 장점은 다음과 같습니다.
+- 배포시 현재 우리의 테스트코드가 프로덕션 코드의 몇 퍼센트를 커버하고 있는지 알 수 있어 자신감(?)이 생기는 것 같습니다.
+- 리팩토링할 때 테스트코드가 이 로직은 커버를 하고 있으니까 일단 해보자라는 마인드가 생겼습니다. 로직은 테스트코드가 검증하니까!
