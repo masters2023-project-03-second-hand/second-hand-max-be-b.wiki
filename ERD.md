@@ -1,1 +1,1 @@
-![image](https://github.com/masters2023-project-03-second-hand/second-hand-max-be-b/assets/66981851/9aaa8346-95c1-467a-a1cd-2294891a2a0b)
+![image](https://github.com/masters2023-project-03-second-hand/second-hand-max-be-b/assets/66981851/3b4946cb-a510-4d6f-b2d5-08928dc8b7b7)
