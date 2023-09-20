@@ -6,6 +6,7 @@
 ## BE 룰
 - [BE 룰](https://github.com/masters2023-project-03-second-hand/second-hand-max-be-b/wiki/BE-%EB%A3%B0)
 - [브랜치 전략과 커밋 컨벤션](https://github.com/masters2023-project-03-second-hand/second-hand-max-be-b/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5%EA%B3%BC-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [머지 전략](https://github.com/masters2023-project-03-second-hand/second-hand-max-be-b/wiki/%EA%B9%83-%EB%A8%B8%EC%A7%80-%EC%A0%84%EB%9E%B5%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EA%B2%B0%EC%A0%95%ED%95%A0%EA%B9%8C!)
 
 ## ERD
 - [ERD](https://github.com/masters2023-project-03-second-hand/second-hand-max-be-b/wiki/ERD)
