@@ -19,3 +19,4 @@
 - [Testcontainers 적용기](https://github.com/masters2023-project-03-second-hand/second-hand-max-be-b/wiki/Testcontainers-%EC%A0%81%EC%9A%A9%EA%B8%B0)
 - [Github Container Registry 적용기](https://github.com/masters2023-project-03-second-hand/second-hand-max-be-b/wiki/Github-Container-Registry-%EC%A0%81%EC%9A%A9%EA%B8%B0)
 - [Jacoco를 통한 코드 커버리지 측정](https://github.com/masters2023-project-03-second-hand/second-hand-max-be-b/wiki/Jacoco%EB%A5%BC-%ED%86%B5%ED%95%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BB%A4%EB%B2%84%EB%A6%AC%EC%A7%80-%EB%B6%84%EC%84%9D)
+- [롱폴링으로 채팅을 구현하게된 이유](https://github.com/masters2023-project-03-second-hand/second-hand-max-be-b/wiki/%EC%B1%84%ED%8C%85%EC%9D%80-%EC%96%B4%EB%96%BB%EA%B2%8C-%EA%B5%AC%ED%98%84%ED%95%B4%EC%95%BC-%ED%95%A0%EA%B9%8C%3F)
