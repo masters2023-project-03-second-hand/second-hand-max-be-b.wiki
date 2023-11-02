@@ -83,20 +83,11 @@ public abstract class TestContainer {
 Docker 에서 `redis` 이미지를 pull 받아 docker container 포트를 6379포트로 노출시킵니다.
 
 ```java
-   static final MySQLContainer mySQLContainer = new MySQLContainer(DockerImageName.parse("mysql:8.0.34"))
-            .withDatabaseName("second_hand")
-            .withUsername("root")
-            .withPassword("root");
-```
-Docker에서 `msyql:8.0.34` 이미지를 pull 받아 MySQL 컨테이를 띄웁니다. 초기 DB이름, username, password를 설정합니다.
-
-```java
     static {
         redis.start();
-        mySQLContainer.start();
     }
 ```
-static 필드로 각 컨테이너를 시작합니다.
+static 필드로 컨테이너를 시작합니다.
 
 ```java
     @DynamicPropertySource
