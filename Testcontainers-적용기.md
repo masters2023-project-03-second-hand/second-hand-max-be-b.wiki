@@ -57,20 +57,15 @@ spring:
 
 ## 테스트 컨테이너 클래스 작성
 현재 redis, mysql 컨테이너를 띄워야 하는 상황이기 때문에 먼저 컨테이너를 만드는 클래스를 작성합니다.
+하지만 위에서 .yml 파일을 통해 MySQL 설정은 완료가 되었습니다.
 ```java
 public abstract class TestContainer {
 
     static final GenericContainer redis = new GenericContainer(DockerImageName.parse("redis"))
             .withExposedPorts(6379);
 
-    static final MySQLContainer mySQLContainer = new MySQLContainer(DockerImageName.parse("mysql:8.0.34"))
-            .withDatabaseName("second_hand")
-            .withUsername("root")
-            .withPassword("root");
-
     static {
         redis.start();
-        mySQLContainer.start();
     }
 
     @DynamicPropertySource
